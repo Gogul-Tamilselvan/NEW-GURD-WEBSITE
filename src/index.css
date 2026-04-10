@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --gold-primary: #d4af37;
+  --gold-light: #f3e5ab;
+  --gold-dark: #aa8529;
+  --black: #111111;
+  --text-dark: #333333;
+  --text-light: #f5f5f5;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-image: url('/bg_pattern.png');
+  background-repeat: repeat;
+  background-size: cover; /* or 400px to tile */
+  background-position: center top;
+  background-attachment: fixed;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Tiling fix */
+body {
+  background-size: 500px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Common Card/Content Wrapper Styling */
+.gold-card {
+  background-color: rgba(243, 229, 171, 0.95);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  padding: 40px;
+  margin: 40px auto;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+}
+
+.gold-card h1, .gold-card h2 {
+  text-align: center;
+  color: var(--black);
+}
+
+.gold-card p {
+  margin-bottom: 1rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: var(--black);
+  color: var(--gold-light);
+  border: 1px solid var(--gold-primary);
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--gold-primary);
+  color: var(--black);
+  border-color: var(--black);
+}
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.8rem; }
+  h3 { font-size: 1.5rem; }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .gold-card {
+    padding: 25px 20px;
+    margin: 20px auto;
+  }
+  
+  .content-body {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.5rem; }
+  
+  .gold-card {
+    padding: 20px 15px;
+  }
+}
